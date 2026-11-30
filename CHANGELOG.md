@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7](https://github.com/EvuMods/EvuAreaHarvest/compare/v0.2.6...v0.2.7) (2026-11-30)
+
+
+### Bug Fixes
+
+* rebuild against Valheim 27032955 ([f176238](https://github.com/EvuMods/EvuAreaHarvest/commit/f176238da574f3a67396408d46e6ada07a169f76))
+
 ## [0.2.6](https://github.com/EvuMods/EvuAreaHarvest/compare/v0.2.5...v0.2.6) (2026-11-26)
 
 
